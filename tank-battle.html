@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>坦克大战</title>
+    <link rel="stylesheet" href="tank-battle.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="game-header">
+            <div class="game-info">
+                <span>关卡: <span id="level-display">1</span></span>
+                <span>敌方坦克: <span id="enemies-display">0</span></span>
+            </div>
+            <div class="player-health">
+                <span>生命值:</span>
+                <div id="health-bar">
+                    <div id="health-fill"></div>
+                </div>
+            </div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+        <div id="message-overlay">
+            <div class="message-box" id="message-box">
+                <h2 id="message-title">坦克大战</h2>
+                <p id="message-text">准备好开始游戏了吗？</p>
+                <button id="start-btn" onclick="startGame()">开始游戏</button>
+                <button id="next-level-btn" onclick="nextLevel()" style="display: none;">下一关</button>
+                <button id="restart-btn" onclick="restartGame()" style="display: none;">重新开始</button>
+            </div>
+        </div>
+    </div>
+    <script src="tank-battle.js"></script>
+</body>
+</html>

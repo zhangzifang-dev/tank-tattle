@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+#game-container {
+    position: relative;
+    width: 800px;
+    height: 620px;
+    background: #0a0a0a;
+    border: 3px solid #4a9eff;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(74, 158, 255, 0.3);
+}
+
+#game-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: rgba(0, 0, 0, 0.8);
+    border-bottom: 2px solid #4a9eff;
+    color: #4a9eff;
+    font-weight: bold;
+}
+
+.game-info {
+    display: flex;
+    gap: 20px;
+}
+
+.game-info span {
+    font-size: 14px;
+}
+
+.player-health {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+#health-bar {
+    width: 150px;
+    height: 20px;
+    background: #333;
+    border: 1px solid #4a9eff;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+#health-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #ff4444, #ff6b6b);
+    transition: width 0.3s ease;
+}
+
+#gameCanvas {
+    display: block;
+    margin: 10px auto;
+    background: #1a1a1a;
+    border: 2px solid #333;
+}
+
+#message-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.message-box {
+    text-align: center;
+    color: white;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+#message-title {
+    font-size: 36px;
+    margin-bottom: 15px;
+    text-shadow: 0 0 10px rgba(74, 158, 255, 0.5);
+}
+
+#message-text {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: #ccc;
+}
+
+.message-box button {
+    margin: 5px 10px;
+    padding: 12px 30px;
+    font-size: 16px;
+    background: linear-gradient(135deg, #4a9eff, #2d7dd2);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.message-box button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(74, 158, 255, 0.4);
+}
+
+.message-box button:active {
+    transform: translateY(0);
+}
